@@ -1,6 +1,6 @@
 ## About
 
-** In this section I learn What an ERC20/eip20 is and how create one manually from https://eips.ethereum.org/EIPS/eip-20 and automatically using Oppenzepplin github package 
+** In this section I learn What an ERC20/eip20 is and how create one manually from https://eips.ethereum.org/EIPS/eip-20 and automatically using Oppenzepplin github package -> https://github.com/OpenZeppelin/openzeppelin-contracts
 
 ## Foundry
 
